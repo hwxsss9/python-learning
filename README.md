@@ -1,5 +1,3 @@
-# python-learning
-My Python learning journey - small tools written while learning
 # Python 学习记录
 
 网络工程专业学生学Python，目标是参与开源贡献。
